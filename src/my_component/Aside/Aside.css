@@ -1,0 +1,269 @@
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    height: calc(100vh - 75px);
+    padding: 25px 16px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    background: var(--header-bg);
+    border-right: 1px solid var(--border);
+}
+
+/* CREATE BUTTON */
+
+.sidebar_create {
+    width: 100%;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.sidebar_create:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+/* SECTIONS */
+
+.sidebar_section {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar_heading {
+    color: var(--text-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.sidebar_heading_row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.category_add {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    padding: 5px;
+    margin-bottom: 8px;
+}
+
+.category_add:hover {
+    color: white;
+}
+
+/* LINKS */
+
+.sidebar_link {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    background: transparent;
+    color: var(--text-secondary);
+    border: none;
+    border-radius: 8px;
+
+    font-size: 13px;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.sidebar_link i {
+    width: 17px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.sidebar_link:hover {
+    background: var(--menu-bg);
+    color: var(--text);
+}
+
+.sidebar_link.active {
+    background: rgba(118, 87, 232, 0.15);
+    color: #a48fff;
+    font-weight: 600;
+}
+
+/* CATEGORY COLORS */
+
+.category_dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.category_dot.purple {
+    background: #9b7bff;
+}
+
+.category_dot.blue {
+    background: #56a6f5;
+}
+
+.category_dot.green {
+    background: #48c99a;
+}
+
+/* BOTTOM STORAGE */
+
+.sidebar_bottom {
+    margin-top: auto;
+}
+
+.storage_info {
+    padding: 13px;
+    background: var(--menu-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.storage_text {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text);
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.storage_text span:last-child {
+    color: #9b7bff;
+}
+
+.storage_bar {
+    width: 100%;
+    height: 5px;
+    background: #393e4d;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.storage_progress {
+    width: 25%;
+    height: 100%;
+    background: var(--primary);
+    border-radius: 10px;
+}
+
+.storage_info p {
+    color: var(--text-secondary);
+    font-size: 10px;
+    margin-top: 9px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .sidebar {
+        width: 210px;
+        min-width: 210px;
+        padding: 20px 12px;
+    }
+}
+
+
+.sidebar_count {
+    margin-left: auto;
+    min-width: 22px;
+    padding: 3px 7px;
+    border-radius: 20px;
+    background: rgba(255, 92, 92, 0.15);
+    color: #ff7777;
+    font-size: 11px;
+    text-align: center;
+}
+
+
+.category_input_box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 8px 0;
+    padding: 5px;
+    background: var(--menu-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.category_input_box input {
+    width: 100%;
+    min-width: 0;
+    padding: 6px;
+    color: var(--text);
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 12px;
+}
+
+.category_input_box button {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 6px;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+}
+
+.category_empty {
+    color: var(--text-secondary);
+    font-size: 12px;
+    padding: 8px;
+}
+
+
+.category_item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+}
+
+.category_select {
+    flex: 1;
+    min-width: 0;
+}
+.category_delete {
+    opacity: 1;
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.category_delete:hover {
+    color: #ff5c65;
+    background: rgba(255, 92, 101, 0.12);
+}
